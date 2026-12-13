@@ -1,6 +1,6 @@
 # Rafael Fuentes
 
-AI Infrastructure Engineer | Automation | Cybersecurity for Critical Systems
+**AI Infrastructure Engineer | Automation | Cybersecurity for Critical Systems**
 
 Senior infrastructure and cybersecurity specialist with more than **21 years of experience working in critical infrastructure environments**.
 
@@ -8,12 +8,24 @@ My work focuses on building **secure, automated and intelligent infrastructure s
 
 ---
 
+## Featured Projects
+
+| Project | Description |
+|---|---|
+| [**secretscope**](https://github.com/falitroke/secretscope) | Fast secret scanner for repositories — entropy analysis + 18 pattern rules, SARIF output for code scanning. |
+| [**logsentinel**](https://github.com/falitroke/logsentinel) | Streaming log anomaly detector — parses common formats and flags spikes with EWMA z-scores. |
+| [**ragkit**](https://github.com/falitroke/ragkit) | Minimal RAG toolkit — chunking, pluggable embeddings, vector index and hybrid retrieval. |
+| [**zipbench**](https://github.com/falitroke/zipbench) | Compression benchmark harness — hand-rolled RLE/LZ77 codecs plus stdlib/zstd/brotli adapters. |
+| [**promptbench**](https://github.com/falitroke/promptbench) | Deterministic prompt regression testing — scored suites, baseline diffs, offline mock models. |
+
+---
+
 ## Current Focus
 
-• AI-assisted infrastructure automation
-• Intelligent monitoring systems
-• Autonomous agents for infrastructure operations
-• DevOps and platform engineering
+- AI-assisted infrastructure automation
+- Intelligent monitoring systems
+- Autonomous agents for infrastructure operations
+- DevOps and platform engineering
 
 ---
 
@@ -21,40 +33,15 @@ My work focuses on building **secure, automated and intelligent infrastructure s
 
 **Infrastructure**
 
-Linux
-Docker
-Server infrastructure
-Infrastructure monitoring
+Linux · Docker · Server infrastructure · Infrastructure monitoring
 
 **Security**
 
-Enterprise firewalls
-Web Application Firewalls (WAF)
-Network Access Control
-Threat detection and incident response
+Enterprise firewalls · Web Application Firewalls (WAF) · Network Access Control · Threat detection and incident response
 
 **Automation & Development**
 
-Python
-Automation scripting
-Infrastructure tooling
-AI integrations
-
----
-
-## Selected Projects
-
-AI Infrastructure Automation
-Tools designed to monitor infrastructure and detect anomalies using Python and containerized environments.
-
-Autonomous AI Agents
-Intelligent agents capable of executing operational tasks and integrating with external APIs.
-
-AI Security Monitoring
-Prototype system for detecting anomalies in infrastructure logs and network activity.
-
-DevOps AI Assistant
-Automation tool designed to assist DevOps operations by analyzing logs and suggesting solutions.
+Python · Automation scripting · Infrastructure tooling · AI integrations
 
 ---
 
@@ -70,11 +57,10 @@ Currently exploring how **AI can improve infrastructure operations and monitorin
 
 I write about infrastructure, cybersecurity and AI systems.
 
-https://falifuentes.com
+🌐 https://falifuentes.com
 
 ---
 
 ## Connect
 
-LinkedIn
-https://linkedin.com/in/rafaelfuente
+💼 [LinkedIn](https://linkedin.com/in/rafaelfuente)
