@@ -17,6 +17,7 @@ My work focuses on building **secure, automated and intelligent infrastructure s
 | [**ragkit**](https://github.com/falitroke/ragkit) | Minimal RAG toolkit — chunking, pluggable embeddings, vector index and hybrid retrieval. |
 | [**zipbench**](https://github.com/falitroke/zipbench) | Compression benchmark harness — hand-rolled RLE/LZ77 codecs plus stdlib/zstd/brotli adapters. |
 | [**promptbench**](https://github.com/falitroke/promptbench) | Deterministic prompt regression testing — scored suites, baseline diffs, offline mock models. |
+| [**mcpops**](https://github.com/falitroke/mcpops) | MCP server exposing ops tools for agents — secret scanning and log anomaly detection over stdio. |
 
 ---
 
@@ -58,9 +59,3 @@ Currently exploring how **AI can improve infrastructure operations and monitorin
 I write about infrastructure, cybersecurity and AI systems.
 
 🌐 https://falifuentes.com
-
----
-
-## Connect
-
-💼 [LinkedIn](https://linkedin.com/in/rafaelfuente)
